@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+wandb/
+cache/
+checkpoints/
+submissions/
+.env
+test.sh
+output*.log
